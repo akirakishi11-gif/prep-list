@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Recipe Jan</title>
-<link rel="apple-touch-icon" href="IMG_0555.jpeg">
+<title>Prep List – Ramen Jan!</title>
 <style>
 :root{--bg:#f6f2ea;--card:#fff;--text:#1f1b16;--sub:#7a7066;--line:#e6dfd4;--accent:#c8402b;--ok:#2f7d4f;--okbg:#e4f3ea;--warnbg:#fdeae5;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -73,8 +72,6 @@ p.pl{font-size:17px;margin:5px 0}
 .pic.b{object-position:center bottom}
 .pic.tp{object-position:center top}
 .note .hy{font-size:12px;font-weight:700;color:var(--accent);margin-top:3px;text-align:center}
-.note.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
-.note.row .hy{margin-top:0;text-align:left}
 .note{background:rgba(56,152,222,.18);border-radius:10px;padding:8px 10px;font-weight:700;margin:4px 0}
 .empty{color:var(--sub);text-align:center;padding:30px 0}
 textarea[hidden]{display:none}
@@ -150,7 +147,7 @@ STEP 5: Skim the fat and add flavor (5 hours later)
 1. Skim off the chicken fat (chicken oil).
 2. Add katsuobushi 12 g, dried chili 2, and clams 200 g.
 
-STEP 6: Strain
+STEP 6: Strain (6 hours later)
 1. Turn off the heat.
 2. Strain through a sieve.
 3. Keep the chicken carcasses for tomorrow's paitan soup.
@@ -495,7 +492,7 @@ chintan:`# 材料
 1. 鶏油を取る。
 2. 鰹節12g、鷹の爪2本、アサリ200gを加える。
 
-ステップ6: 濾す
+ステップ6: 濾す（6時間後）
 1. 火を止める。
 2. ざるで濾す。
 3. 鶏ガラは翌日のパイタンスープ用に取っておく。
@@ -844,7 +841,7 @@ chintan:`# Ингредиенты
 1. Снять куриный жир (куриное масло).
 2. Добавить кацуобуси 12 г, сушёный чили 2 шт. и моллюсков асари 200 г.
 
-Шаг 6: Процедить
+Шаг 6: Процедить (через 6 часов)
 1. Выключить огонь.
 2. Процедить через сито.
 3. Каркасы оставить для завтрашнего пайтана.
@@ -1189,7 +1186,7 @@ chintan:`# Բաղադրիչներ
 1. Հանել հավի ճարպը (հավի յուղ)։
 2. Ավելացնել կացուոբուշի 12 գ, չոր չիլի 2 հատ և ասարի կակղամորթ 200 գ։
 
-Քայլ 6: Քամել
+Քայլ 6: Քամել (6 ժամ հետո)
 1. Անջատել կրակը։
 2. Քամել մաղով։
 3. Հավի կմախքները պահել վաղվա պայտանի համար։
@@ -1534,7 +1531,7 @@ chintan:`# مواد لازم
 1. چربی مرغ (روغن مرغ) را بگیرید.
 2. کاتسوئوبوشی 12 گرم، فلفل چیلی خشک 2 عدد و صدف آساری 200 گرم را اضافه کنید.
 
-مرحله 6: صاف کردن
+مرحله 6: صاف کردن (6 ساعت بعد)
 1. حرارت را خاموش کنید.
 2. با صافی صاف کنید.
 3. استخوان‌های مرغ را برای سوپ پایتان فردا نگه دارید.
@@ -1948,7 +1945,7 @@ function renderView(text){
     else if(line.startsWith("- "))view.append(el("div","b",line.slice(2)));
     else view.append(el("p","pl"+(isW(line)?" warn":""),cl(line)));
   });
-  if(cool!==null){const bx=el("div","pl note"+(lang==="ja"?" row":""));bx.append(el("div",null,"❄ "+cool));if(hyg)bx.append(el("div","hy",hyg));view.append(bx)}
+  if(cool!==null){const bx=el("div","pl note");bx.append(el("div",null,"❄ "+cool));if(hyg)bx.append(el("div","hy",hyg));view.append(bx)}
   tail.forEach(l=>{const mm=l.trim().match(/^\[img:(\w+)\]$/);if(mm)addImg(mm[1])});
 }
 function setBtns(mode){
